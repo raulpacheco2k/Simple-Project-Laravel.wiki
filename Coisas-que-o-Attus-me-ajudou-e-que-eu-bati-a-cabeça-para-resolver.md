@@ -1,2 +1,3 @@
 1. Estava erro ao rodar a migration já fazia um tempo, então pedi ajuda ao Attus, que também não consegiu resolver, após um tempo resolvi. Como estava usando Docker o .env estava _DB_HOST=127.0.0.1_ só alterei para _DB_HOST=mysql_
 1. Na view eu estava usando a função _number_format()_ do php para formatar o valor vindo do banco de dados, porem saiba que não era legal fazer esse tipo de coisa, pois já tinha ouvido o João Witor falar sobre assessor. Pedi ajuda ao Attus para saber como que faz.
+3. Me ajudou a implementar o método de delete, meu método delete estava _public function destroy(Product $product)_ e eu estava mandando o ID do produto pela view, ele me ajudou a identificar o erro e o delete ficou _public function destroy($product)_
