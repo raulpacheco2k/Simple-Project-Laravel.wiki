@@ -1,0 +1,1 @@
+1. Na view eu estava usando a função _number_format()_ do php para formatar o valor vindo do banco de dados, porem saiba que não era legal fazer esse tipo de coisa, pois já tinha ouvido o João Witor falar sobre assessor. Pedi ajuda ao Attus para saber como que faz.## 
